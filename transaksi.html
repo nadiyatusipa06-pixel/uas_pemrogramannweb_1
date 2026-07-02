@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Transaksi | FoodOrder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+    <div class="logo">
+
+        <img src="logo1.png" alt="Logo1">
+
+        <div>
+
+            <h2>FoodOrder</h2>
+
+            <span>Lezat dalam Setiap Gigitan</span>
+
+        </div>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="index.html">Beranda</a></li>
+
+            <li><a href="transaksi.html" class="active">Transaksi</a></li>
+
+            <li><a href="profil.html">Profil</a></li>
+
+            <li><a href="login.html" class="btn-login">Login</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+    <h1>Form Pemesanan</h1>
+
+    <p>Silakan isi data pesanan Anda dengan lengkap.</p>
+
+</section>
+
+<!-- Form -->
+
+<div class="container">
+
+<div class="form-grid">
+
+<div class="form-card">
+
+<h2>Data Pemesanan</h2>
+
+<form id="formTransaksi">
+
+<label>Nama Pemesan</label>
+
+<input type="text" id="nama" placeholder="Masukkan nama">
+
+<label>Menu Makanan</label>
+
+<select id="menu">
+
+<option value="">-- Pilih Menu --</option>
+
+<option>Burger Spesial</option>
+
+<option>Pizza</option>
+
+<option>Ramen</option>
+
+<option>Steak</option>
+
+<option>Salad</option>
+
+<option>Milk Tea</option>
+
+</select>
+
+<label>Kategori</label>
+
+<select id="kategori">
+
+    <option value="">-- Pilih Kategori --</option>
+
+    <option>Makanan</option>
+
+    <option>Minuman</option>
+
+    <option>Dessert</option>
+
+</select>
+
+<label>Jumlah Pesanan</label>
+
+<input type="number" id="jumlah" placeholder="Jumlah">
+
+<label>Alamat Pengiriman</label>
+
+<textarea id="alamat" rows="4" placeholder="Masukkan alamat lengkap"></textarea>
+
+<label>Catatan</label>
+
+<textarea id="catatan" rows="3" placeholder="Contoh: Tidak pedas"></textarea>
+
+<button type="submit">
+
+Simpan Pesanan
+
+</button>
+
+</form>
+
+</div>
+
+<!-- Informasi -->
+
+<div class="info-card">
+
+<h2>Informasi</h2>
+
+<p>
+
+🕒 Jam Operasional
+
+<br><br>
+
+08.00 - 22.00 WIB
+
+</p>
+
+<hr>
+
+<p>
+
+🚚 Estimasi Pengiriman
+
+<br><br>
+
+20 - 40 Menit
+
+</p>
+
+<hr>
+
+<p>
+
+💳 Metode Pembayaran
+
+</p>
+
+<ul>
+
+<li>Transfer Bank</li>
+
+<li>QRIS</li>
+
+<li>E-Wallet</li>
+
+<li>COD</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- Tabel -->
+
+<h2 style="margin-top:50px; text-align:center;">
+
+Daftar Pesanan
+
+</h2>
+
+</h2>
+
+<table>
+
+<tr>
+
+<th>No</th>
+
+<th>Nama Transaksi</th>
+
+<th>Jumlah</th>
+
+<th>Kategori</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Burger Spesial</td>
+
+<td>2</td>
+
+<td>Makanan</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Milk Tea</td>
+
+<td>1</td>
+
+<td>Minuman</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Salad</td>
+
+<td>3</td>
+
+<td>Makanan</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+
+<h3>FoodOrder</h3>
+
+<p>Terima kasih telah mempercayakan pesanan Anda kepada kami.</p>
+
+<p>© 2026 FoodOrder</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
